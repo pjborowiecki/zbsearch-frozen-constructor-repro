@@ -1,0 +1,11 @@
+{
+  "name": "zbsearch-frozen-constructor-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "zbsearch": "4.0.4"
+  }
+}
